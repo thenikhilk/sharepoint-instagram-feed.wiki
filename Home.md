@@ -6,10 +6,14 @@ This web part enables Office 365 SharePoint users to embed instagram feeds from 
 
 ## Documentation
 
-- [Installation Guide](https://github.com/thenikhilk/sharepoint-instagram-feed/raw/master/documentation/installation-guide.md "Installation Guide")
-- [Developer Guide](https://github.com/thenikhilk/sharepoint-instagram-feed/raw/master/documentation/developer-guide.md "Developer Guide")
+- [Installation Guide](https://github.com/thenikhilk/sharepoint-instagram-feed/wiki/installation-guide "Installation Guide")
+- [Developer Guide](https://github.com/thenikhilk/sharepoint-instagram-feed/wiki/developer-guide "Developer Guide")
 
-## Nest Steps
+## Demo
+
+![Demo](https://github.com/thenikhilk/sharepoint-instagram-feed/raw/master/documentation/assets/demo.gif "Demo")
+
+## Next Steps
 
 App to be soon available from Microsoft Store.
 
