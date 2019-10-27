@@ -1,5 +1,3 @@
-# Developer Guide
-
 ## Setup
 
 To setup download/clone the repo and run the following commands at root
